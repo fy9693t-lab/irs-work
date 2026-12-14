@@ -2,17 +2,17 @@
 
 A project-based route to a deep, working understanding of FICC markets, aimed at the job of a **global macro portfolio manager**. Rates come first, then credit, FX and commodities.
 
-The rule throughout: **understand the math on paper before you code it, then build the tool and use it on real data.**
+The rule throughout: **every concept is taught together with code.** Each idea is explained briefly, implemented from scratch in a notebook, verified with `assert`s, then practised in a self-checking exercise. Books are references and accuracy checks, not the main path.
 
 ## How each project works
 
 | Phase | What you do | Where it lives |
 |---|---|---|
-| 1. Read | Assigned chapters (see the syllabus) | `syllabus/` |
-| 2. Notes | Write your own concept notes in your own words | `projects/<p>/notes.md` |
-| 3. Problems | Pen-and-paper problem set; check against the solutions only after you try | `projects/<p>/problems.md`, `solutions.md` |
-| 4. Build | Python notebook + reusable code in the `ficc` library | `projects/<p>/*.ipynb`, `lib/ficc/` |
-| 5. Exam | Timed exam at the end of each project, marked with feedback | `exams/` |
+| 1. Learn by code | Interactive notebook: concept → from-scratch code → `assert` → exercise | `units/<u>/*.ipynb` |
+| 2. Experiment | Change the inputs at the top (marked 👉) or use the 🧪 cell, re-run, explain what moved | same notebook |
+| 3. Problems | Problem set, including a macro PM trade design question | `units/<u>/problems.md`, `solutions.md` |
+| 4. Library | Reusable code that grows unit by unit, with tests | `lib/ficc/`, `tests/` |
+| 5. Review | Cheat sheet + book references, exam at the end of each project | `units/<u>/notes.md`, `exams/` |
 
 Budget: about 3 to 4 hours a week. Check-in every Wednesday (`check-ins/`).
 
@@ -37,7 +37,8 @@ Budget: about 3 to 4 hours a week. Check-in every Wednesday (`check-ins/`).
 |---|---|---|
 | IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` notes, problems, solutions, notebook |
 
-## Run it
+## Run it (VS Code)
+Open the folder in VS Code with the Python and Jupyter extensions, then:
 ```
 pip install -r requirements.txt
 python -m pytest tests          # accuracy checks, including the S&B worked examples

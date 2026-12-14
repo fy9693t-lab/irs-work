@@ -1,9 +1,9 @@
-# 单元 IRS-01：利率互换（IRS）的类型
+# 单元 IRS-01：利率互换（IRS）的类型 · 速查表
 
-> 目标：能说清每种 IRS 的**现金流结构、谁在用、表达什么观点、怎么定价**，并能用 `lib/ficc/swaps.py` 算出来。
-> 教材依据：Schofield & Bowler（下称 S&B）页码为书上印刷页码，已和上传的 PDF 逐页核对。Neftci 第 1.6 节（swaps 定义）作为补充。Tuckman 未上传，暂不引用页码。
+> **主线在 `irs_types.ipynb`**：每个概念都配从零实现的代码、验证和练习。这份文件只是速查表，学完后用来复习。
+> 书只作参考：S&B 页码已和 PDF 核对，想深入某一类时再翻。
 
-**阅读顺序（约 1.5 小时）**
+**参考阅读（可选）
 1. S&B 1.5 “Derivative Fundamentals” 中的 IRS、asset swap、OIS 部分（pp. 13–15）
 2. S&B 2.5 “The Spot–Swap Relationship”（pp. 43–48），这是本单元定价的核心
 3. S&B 附录 2.2 “OIS Discounting”（pp. 59–62），重点是公式 (A1)
