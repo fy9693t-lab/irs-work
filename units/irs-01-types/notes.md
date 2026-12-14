@@ -1,7 +1,9 @@
 # 单元 IRS-01：利率互换（IRS）的类型 · 速查表
 
 > **主线在 `irs_types.ipynb`**：每个概念都配从零实现的代码、验证和练习。这份文件只是速查表，学完后用来复习。
-> 书只作参考：S&B 页码已和 PDF 核对，想深入某一类时再翻。
+> **主教材：Tuckman & Serrat 第 4 版**：第 13 章 Interest Rate Swaps（p. 319 起）、第 12 章 Short-Term Rates and Their Derivatives（p. 289 起，SOFR 与 OIS）、第 2 章 Swap, Spot, and Forward Rates（p. 65 起，用互换利率建曲线，也就是本单元的 bootstrap）。
+> 辅助参考：S&B（页码已和 PDF 核对）、Neftci。
+> 注意：上传的 Tuckman 文件只有目录和前言，后面是无关内容。目前只核对了章节和起始页，公式还不能和原书逐条核对。
 
 **参考阅读（可选）
 1. S&B 1.5 “Derivative Fundamentals” 中的 IRS、asset swap、OIS 部分（pp. 13–15）

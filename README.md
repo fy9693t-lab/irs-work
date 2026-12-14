@@ -27,7 +27,8 @@ Budget: about 3 to 4 hours a week. Check-in every Wednesday (`check-ins/`).
 **Later phases:** credit, inflation, FX, commodities, and a macro framework (central banks, data, sizing and risk).
 
 ## References
-- Tuckman & Serrat, *Fixed Income Securities* (3rd ed.), the core text for rates
+- **Tuckman & Serrat, *Fixed Income Securities* (4th ed., 2022): the primary text.** Definitions and conventions follow it.
+Supporting references:
 - Schofield & Bowler, *Trading the Fixed Income, Inflation and Credit Markets: A Relative Value Guide*
 - Neftci, *An Introduction to the Mathematics of Financial Derivatives* (3rd ed.)
 - Gliner, *Global Macro Trading: Profiting in a New World Economy*
