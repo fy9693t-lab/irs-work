@@ -57,6 +57,19 @@ for ws in wb.worksheets:
             ws.conditional_formatting.add(c.coordinate, FormulaRule(
                 formula=[f'AND({c.coordinate}<>"",NOT(AND(ISNUMBER({c.coordinate}),ABS({c.coordinate}-({v!r}))<={tol})))'], fill=BAD))
 
+# input-independent self-checks: these stay correct even if you change inputs (years, alpha, N, K)
+v = wb['Vanilla']
+SELF = [
+    ('G23', '=IF(E23="","",IF(ABS(E23-H20)<0.01,"✓ 自检","✗ 应等于 H 列（固定端现值）合计，不是现金流合计"))'),
+    ('G24', '=IF(E24="","",IF(ABS(E24-I20)<0.01,"✓ 自检","✗ 应等于 I 列（浮动端现值）合计，不是现金流合计"))'),
+    ('G25', '=IF(E25="","",IF(ABS(E25-(E23-E24))<0.01,"✓ 自检","✗ 应为 固定端现值 − 浮动端现值"))'),
+    ('G27', '=IF(E27="","",IF(ABS(E27*$D$4*E26-E24)<0.01,"✓ 自检","✗ K*·N·A 应等于浮动端现值"))'),
+    ('G28', '=IF(E28="","",IF(ABS(E28)<0.01,"✓ 自检","✗ 应为 0：检查上面浮动端现值是否用了现值列"))'),
+]
+v['G22'] = '自检（改了输入也有效）'; v['G22'].font = Font(name=F, bold=True, color='C00000')
+for ref, fx in SELF:
+    v[ref] = fx; v[ref].font = Font(name=F, bold=True, color='C00000')
+
 # replace the Python cross-check sheet with a compare sheet
 del wb['核对']
 cmp = wb.create_sheet('对照')
