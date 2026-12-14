@@ -32,7 +32,7 @@ $$V_{\text{fixed}} = K \sum_i \alpha_i D_i \qquad V_{\text{float}} = \sum_i \alp
 - $D_i$：贴现因子；$\alpha_i$：计息期长度；$F_i$：远期利率；$K$：固定利率
 - **年金（annuity）** $A = \sum \alpha_i D_i$，**PV01** = $A \times 1\text{bp} \times N$
 - 单曲线（同一条曲线投射和贴现）、即期起息时，浮动端 = $1 - D_n$，所以 **平价互换利率** $K^* = \dfrac{1-D_n}{A}$
-- 由平价利率反推贴现因子（S&B 公式 A1，p. 61）：$D_t = \dfrac{1 - R_t\sum_{i<t}\alpha_i D_i}{1+R_t\alpha_t}$
+- 由平价利率反推贴现因子（完整推导见 [derivation-bootstrap.md](derivation-bootstrap.md)；S&B 公式 A1，p. 61）：$D_t = \dfrac{1 - R_t\sum_{i<t}\alpha_i D_i}{1+R_t\alpha_t}$
 
 **记住一句话：每一种“新”互换，都是改了三样东西中的一样或几样：① 名义本金路径 ② 两条腿各自的指数 ③ 付款时间/起息时间。** 下面按这个思路分类。
 
