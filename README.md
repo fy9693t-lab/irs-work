@@ -36,7 +36,7 @@ Supporting references:
 ## Units done so far
 | Unit | Topic | Files |
 |---|---|---|
-| IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` Excel workbook (every formula visible), notebook, notes, problems, solutions |
+| IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` Excel workbook (every formula visible) + **blank practice workbook** (`irs_types_practice.xlsx`, self-grading), notebook, bootstrap derivation + fill-in version, notes, problems, solutions |
 
 ## Run it (VS Code)
 Open the folder in VS Code with the Python and Jupyter extensions, then:
