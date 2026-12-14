@@ -32,11 +32,25 @@ Budget: about 3 to 4 hours a week. Check-in every Wednesday (`check-ins/`).
 - Neftci, *An Introduction to the Mathematics of Financial Derivatives* (3rd ed.)
 - Gliner, *Global Macro Trading: Profiting in a New World Economy*
 
+## Units done so far
+| Unit | Topic | Files |
+|---|---|---|
+| IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` notes, problems, solutions, notebook |
+
+## Run it
+```
+pip install -r requirements.txt
+python -m pytest tests          # accuracy checks, including the S&B worked examples
+jupyter lab units/irs-01-types/irs_types.ipynb
+```
+
 ## Layout
 ```
 syllabus/     reading map per project
 exams/        diagnostic + end-of-project exams (solutions in separate files)
 projects/     one folder per project: notes, problems, solutions, notebooks
+units/        focused topic units (e.g. IRS-01), each with notes, problems, solutions, notebook
+tests/        tests that check the library against hand calculations and book examples
 lib/ficc/     the small pricing library you build up across projects
 check-ins/    Wednesday progress logs
 ```
