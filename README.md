@@ -35,7 +35,7 @@ Budget: about 3 to 4 hours a week. Check-in every Wednesday (`check-ins/`).
 ## Units done so far
 | Unit | Topic | Files |
 |---|---|---|
-| IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` notes, problems, solutions, notebook |
+| IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` Excel workbook (every formula visible), notebook, notes, problems, solutions |
 
 ## Run it (VS Code)
 Open the folder in VS Code with the Python and Jupyter extensions, then:
