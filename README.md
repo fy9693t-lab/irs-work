@@ -56,3 +56,12 @@ tests/        tests that check the library against hand calculations and book ex
 lib/ficc/     the small pricing library you build up across projects
 check-ins/    Wednesday progress logs
 ```
+
+
+## Units
+
+| Unit | 内容 | 文件 |
+|---|---|---|
+| irs-01-types | 互换类型与定价 | notes, problems, xlsx, practice, notebook, review |
+| irs-02-replication | 复制定价（五步法） | replication.xlsx |
+| irs-03-risk | PV01、DV01、分桶风险、对冲 | notes, problems, solutions, swap_risk.xlsx, practice, notebook |
