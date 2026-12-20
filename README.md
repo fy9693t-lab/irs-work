@@ -37,6 +37,7 @@ Supporting references:
 | Unit | Topic | Files |
 |---|---|---|
 | IRS-01 | Types of interest rate swaps (vanilla/OIS, forward-start, zero-coupon, amortizing, basis, asset swap, CMS, inflation, cancellable, XCCY) | `units/irs-01-types/` Excel workbook (every formula visible) + **blank practice workbook** (`irs_types_practice.xlsx`, self-grading), notebook, bootstrap derivation + fill-in version, notes, problems, solutions |
+| ASW-01 | Par/par 2.5x leveraged asset swap on UKT 4¼ 2049: ASW methods (S&B 5.3.8), G1 model legs and risk report reproduced, leverage maths | `units/asw-01-par-par-leveraged/` Excel workbook (`asw_par_par_lev.xlsx`) |
 
 ## Run it (VS Code)
 Open the folder in VS Code with the Python and Jupyter extensions, then:
